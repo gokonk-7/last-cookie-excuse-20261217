@@ -1,0 +1,13 @@
+kit/
+kit.zip
+competition.json
+requirements.json
+output/
+__pycache__/
+transcripts.tar.gz
+SUBMIT.md
+prompt.txt
+muse-usage.jsonl
+submit-out.txt
+check-out.txt
+bundle-out.txt
